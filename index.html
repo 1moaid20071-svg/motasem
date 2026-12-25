@@ -1,0 +1,1042 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Al-Mu'tasim Hani Aqil | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --navy: #071426;
+    --navy2: #0c1d33;
+    --gold: #c9a96e;
+    --gold-light: #e0c58f;
+    --white: #f5f2eb;
+    --muted: #aeb8c5;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--navy);
+    color: var(--white);
+    font-family: 'DM Sans', sans-serif;
+    overflow-x: hidden;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.gold {
+    color: var(--gold);
+}
+
+/* HEADER */
+
+header {
+    height: 82px;
+    padding: 0 7.5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #ffffff13;
+    position: relative;
+    z-index: 10;
+    background: var(--navy);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.brand-mark {
+    width: 32px;
+    height: 32px;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    display: grid;
+    place-items: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: #c7ced7;
+    font-size: 12px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+.lang-switch {
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    background: transparent;
+    padding: 9px 15px;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 690px;
+    padding: 85px 10%;
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    align-items: center;
+    gap: 6%;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero:before {
+    content: "";
+    position: absolute;
+    width: 550px;
+    height: 550px;
+    border: 1px solid #c9a96e20;
+    border-radius: 50%;
+    right: -180px;
+    top: 40px;
+}
+
+.hero-glow {
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    background: #b58b4930;
+    filter: blur(120px);
+    right: 15%;
+    top: 20%;
+}
+
+.hero-copy,
+.hero-visual {
+    position: relative;
+    z-index: 1;
+}
+
+.eyebrow,
+.section-kicker {
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 2.5px;
+    font-weight: bold;
+}
+
+.eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.eyebrow-line {
+    width: 35px;
+    height: 1px;
+    background: var(--gold);
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(48px, 6vw, 78px);
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.hero-subtitle {
+    color: var(--gold-light);
+    font-size: 15px;
+    margin-bottom: 17px;
+}
+
+.hero-description {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.9;
+    max-width: 480px;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 13px;
+    margin-top: 32px;
+}
+
+.btn {
+    padding: 14px 22px;
+    font-size: 11px;
+    transition: .3s;
+}
+
+.btn-primary {
+    background: var(--gold);
+    color: #101b2a;
+    font-weight: bold;
+}
+
+.btn-primary:hover {
+    background: var(--gold-light);
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    border: 1px solid #ffffff50;
+}
+
+.btn-outline:hover {
+    border-color: var(--gold);
+    color: var(--gold);
+}
+
+.social-proof {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 50px;
+    color: var(--muted);
+    font-size: 10px;
+}
+
+.social-dot {
+    width: 7px;
+    height: 7px;
+    background: var(--gold);
+    border-radius: 50%;
+    box-shadow: 0 0 12px var(--gold);
+}
+
+/* PROFILE PHOTO */
+
+.hero-visual {
+    max-width: 390px;
+    width: 100%;
+    justify-self: center;
+}
+
+.photo-frame {
+    padding: 13px;
+    border: 1px solid #c9a96e80;
+    background: #0d2036;
+    box-shadow: 22px 22px 0 #c9a96e14;
+    position: relative;
+}
+
+.photo-topline {
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 4px 12px;
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: var(--muted);
+}
+
+.photo-frame img {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    object-position: center 25%;
+    display: block;
+}
+
+.photo-caption {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 4px 3px;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+}
+
+.caption-line {
+    flex: 1;
+    height: 1px;
+    background: var(--gold);
+}
+
+.decor {
+    position: absolute;
+    width: 75px;
+    height: 75px;
+    border: 1px solid var(--gold);
+    z-index: -1;
+}
+
+.decor-one {
+    right: -25px;
+    top: -25px;
+}
+
+.decor-two {
+    left: -25px;
+    bottom: -25px;
+}
+
+.scroll-note {
+    position: absolute;
+    bottom: 25px;
+    left: 10%;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #778496;
+    font-size: 8px;
+    letter-spacing: 2px;
+}
+
+.scroll-note span {
+    width: 35px;
+    height: 1px;
+    background: var(--gold);
+}
+
+/* SECTIONS */
+
+.section {
+    padding: 100px 10%;
+    border-top: 1px solid #ffffff12;
+}
+
+.section-kicker {
+    margin-bottom: 50px;
+}
+
+.section-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 9%;
+}
+
+.section h2,
+.contact h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(34px, 4vw, 51px);
+    line-height: 1.25;
+}
+
+/* ABOUT */
+
+.about-text p {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 2;
+}
+
+.info-list {
+    margin-top: 35px;
+    border-top: 1px solid #ffffff20;
+}
+
+.info-list div {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 16px 0;
+    border-bottom: 1px solid #ffffff20;
+}
+
+.info-list span {
+    font-size: 9px;
+    color: var(--gold);
+    letter-spacing: 1.5px;
+}
+
+.info-list strong {
+    font-size: 12px;
+    font-weight: 500;
+    text-align: right;
+}
+
+/* EXPERIENCE */
+
+.experience {
+    background: var(--navy2);
+}
+
+.experience-card {
+    border: 1px solid #c9a96e55;
+    padding: 40px;
+    display: grid;
+    grid-template-columns: 70px 1fr auto;
+    gap: 25px;
+    align-items: center;
+    background: linear-gradient(115deg, #10243b, #0a192b);
+}
+
+.experience-number {
+    font-family: 'Playfair Display', serif;
+    font-size: 35px;
+    color: #c9a96e70;
+}
+
+.card-label {
+    color: var(--gold);
+    font-size: 9px;
+    letter-spacing: 2px;
+    margin-bottom: 14px;
+}
+
+.experience-card h2 {
+    font-size: 39px;
+    margin-bottom: 12px;
+}
+
+.experience-card p {
+    font-size: 13px;
+}
+
+.role-description {
+    color: var(--muted);
+    line-height: 1.8;
+    margin-top: 18px;
+    max-width: 520px;
+}
+
+.experience-stamp {
+    border: 1px solid #c9a96e70;
+    padding: 18px;
+    color: var(--gold);
+    text-align: center;
+    font-size: 12px;
+    letter-spacing: 2px;
+    line-height: 1.8;
+}
+
+.experience-stamp span {
+    font-size: 8px;
+}
+
+/* CONTACT */
+
+.contact {
+    background: radial-gradient(
+        ellipse at 80% 70%,
+        #b58b4918,
+        transparent 42%
+    );
+}
+
+.contact-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px 10%;
+}
+
+.contact-inner > p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.contact-links {
+    grid-column: 2;
+}
+
+.contact-links a {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 18px 0;
+    border-bottom: 1px solid #ffffff20;
+    transition: .3s;
+}
+
+.contact-links a:hover {
+    color: var(--gold);
+    transform: translateX(5px);
+}
+
+.contact-icon {
+    width: 35px;
+    height: 35px;
+    border: 1px solid #c9a96e70;
+    color: var(--gold);
+    display: grid;
+    place-items: center;
+    font-size: 17px;
+}
+
+.contact-links small {
+    display: block;
+    color: #8d9aaa;
+    font-size: 8px;
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+}
+
+.contact-links strong {
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.contact-links b {
+    margin-left: auto;
+    color: var(--gold);
+    font-size: 17px;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 25px 7.5%;
+    border-top: 1px solid #ffffff18;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #8d9aaa;
+    font-size: 9px;
+    gap: 20px;
+}
+
+.back-top {
+    color: var(--gold);
+}
+
+/* ARABIC */
+
+html[dir="rtl"] body {
+    font-family: 'Cairo', sans-serif;
+}
+
+html[dir="rtl"] .hero-copy,
+html[dir="rtl"] .about-text,
+html[dir="rtl"] .experience-card,
+html[dir="rtl"] .contact-inner {
+    text-align: right;
+}
+
+html[dir="rtl"] .eyebrow,
+html[dir="rtl"] .social-proof {
+    flex-direction: row-reverse;
+}
+
+html[dir="rtl"] .info-list strong {
+    text-align: left;
+}
+
+html[dir="rtl"] .scroll-note {
+    left: auto;
+    right: 10%;
+}
+
+html[dir="rtl"] .contact-links {
+    grid-column: 2;
+}
+
+html[dir="rtl"] .contact-links b {
+    margin-left: 0;
+    margin-right: auto;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 800px) {
+
+    header {
+        padding: 0 5%;
+        height: 70px;
+    }
+
+    nav {
+        gap: 14px;
+    }
+
+    nav a {
+        font-size: 10px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 70px 7% 90px;
+        gap: 55px;
+    }
+
+    .hero-visual {
+        max-width: 340px;
+    }
+
+    .photo-frame img {
+        height: 390px;
+    }
+
+    .section {
+        padding: 75px 7%;
+    }
+
+    .section-grid,
+    .contact-inner {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .contact-links,
+    html[dir="rtl"] .contact-links {
+        grid-column: 1;
+    }
+
+    .experience-card {
+        grid-template-columns: 45px 1fr;
+        padding: 25px;
+        gap: 15px;
+    }
+
+    .experience-stamp {
+        grid-column: 2;
+        justify-self: start;
+    }
+
+    .scroll-note {
+        left: 7%;
+    }
+
+    html[dir="rtl"] .scroll-note {
+        right: 7%;
+    }
+}
+
+@media(max-width: 480px) {
+
+    .brand {
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+    nav {
+        gap: 9px;
+    }
+
+    nav a {
+        font-size: 9px;
+    }
+
+    .lang-switch {
+        padding: 7px 9px;
+        font-size: 10px;
+    }
+
+    h1 {
+        font-size: 49px;
+    }
+
+    .hero-actions {
+        flex-wrap: wrap;
+    }
+
+    .photo-frame img {
+        height: 350px;
+    }
+
+    .experience-card h2 {
+        font-size: 31px;
+    }
+
+    footer {
+        flex-wrap: wrap;
+        justify-content: center;
+        text-align: center;
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+    <a class="brand" href="#home">
+        <span class="brand-mark">A</span>
+        <span>PERSONAL<span class="gold">.PROFILE</span></span>
+    </a>
+
+    <nav>
+        <a href="#about" data-en="About" data-ar="من أنا">About</a>
+        <a href="#role" data-en="Experience" data-ar="العمل">Experience</a>
+        <a href="#contact" data-en="Contact" data-ar="تواصل معي">Contact</a>
+    </nav>
+
+    <button class="lang-switch" id="langToggle">العربية</button>
+
+</header>
+
+
+<main>
+
+<!-- HOME -->
+
+<section class="hero" id="home">
+
+    <div class="hero-glow"></div>
+
+    <div class="hero-copy">
+
+        <p class="eyebrow">
+            <span class="eyebrow-line"></span>
+            <span data-en="WELCOME TO MY PERSONAL SPACE"
+                  data-ar="أهلاً بك في مساحتي الشخصية">
+                WELCOME TO MY PERSONAL SPACE
+            </span>
+        </p>
+
+        <h1>
+            <span data-en="Al-Mu'tasim" data-ar="المعتصم">Al-Mu'tasim</span>
+            <br>
+            <span class="gold" data-en="Hani Aqil" data-ar="هاني عيقل">Hani Aqil</span>
+        </h1>
+
+        <p class="hero-subtitle"
+           data-en="English Law Student · Al-Azhar University"
+           data-ar="طالب قانون باللغة الإنجليزية · جامعة الأزهر">
+            English Law Student · Al-Azhar University
+        </p>
+
+        <p class="hero-description"
+           data-en="A law student with an interest in communication, community engagement, and building meaningful connections."
+           data-ar="طالب قانون مهتم بالتواصل والعلاقات المجتمعية وبناء علاقات مهنية وإنسانية مؤثرة.">
+            A law student with an interest in communication,
+            community engagement, and building meaningful connections.
+        </p>
+
+        <div class="hero-actions">
+
+            <a class="btn btn-primary" href="#contact"
+               data-en="Get in touch" data-ar="تواصل معي">
+                Get in touch
+            </a>
+
+            <a class="btn btn-outline" href="#about"
+               data-en="Discover more" data-ar="اكتشف المزيد">
+                Discover more
+            </a>
+
+        </div>
+
+        <div class="social-proof">
+            <span class="social-dot"></span>
+            <span data-en="Public Relations Coordinator · Khotwa Youth Center"
+                  data-ar="منسق العلاقات العامة · مركز خطوة الشبابي">
+                Public Relations Coordinator · Khotwa Youth Center
+            </span>
+        </div>
+
+    </div>
+
+
+    <div class="hero-visual">
+
+        <div class="photo-frame">
+
+            <div class="photo-topline">
+                <span>PROFILE / 01</span>
+                <span class="gold">2026</span>
+            </div>
+
+            <!-- ضع الصورة بجانب ملف index.html باسم profile.jpg أو ضع رابطها المباشر هنا -->
+            <img src="c:\Users\Gamzer\Downloads\WhatsApp Image 2026-12-25 at 5.08.26 PM.jpeg"
+                 alt="Al-Mu'tasim Hani Aqil">
+
+            <div class="photo-caption">
+                <span>AL-MU'TASIM HANI AQIL</span>
+                <span class="caption-line"></span>
+            </div>
+
+        </div>
+
+        <div class="decor decor-one"></div>
+        <div class="decor decor-two"></div>
+
+    </div>
+
+    <div class="scroll-note">
+        <span></span>
+        <small data-en="SCROLL TO EXPLORE"
+               data-ar="مرر لاكتشاف المزيد">
+            SCROLL TO EXPLORE
+        </small>
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section class="about section" id="about">
+
+    <div class="section-kicker">
+        01 / <span data-en="ABOUT ME" data-ar="نبذة عني">ABOUT ME</span>
+    </div>
+
+    <div class="section-grid">
+
+        <h2 data-en="Driven by purpose.<br><span class='gold'>Connected by people.</span>"
+            data-ar="أسعى بهدف واضح،<br><span class='gold'>وأؤمن بقوة التواصل.</span>">
+            Driven by purpose.
+            <br>
+            <span class="gold">Connected by people.</span>
+        </h2>
+
+        <div class="about-text">
+
+            <p data-en="My name is Al-Mu'tasim Hani Aqil. I am an English Law student at Al-Azhar University, developing my knowledge of law alongside my passion for communication and community work."
+               data-ar="أنا المعتصم هاني عيقل، طالب قانون باللغة الإنجليزية في جامعة الأزهر. أعمل على تطوير معرفتي القانونية بالتوازي مع اهتمامي بالتواصل والعمل المجتمعي.">
+                My name is Al-Mu'tasim Hani Aqil.
+                I am an English Law student at Al-Azhar University.
+            </p>
+
+            <div class="info-list">
+
+                <div>
+                    <span data-en="STUDY" data-ar="الدراسة">STUDY</span>
+                    <strong data-en="English Law" data-ar="القانون باللغة الإنجليزية">English Law</strong>
+                </div>
+
+                <div>
+                    <span data-en="UNIVERSITY" data-ar="الجامعة">UNIVERSITY</span>
+                    <strong data-en="Al-Azhar University" data-ar="جامعة الأزهر">Al-Azhar University</strong>
+                </div>
+
+                <div>
+                    <span data-en="LOCATION" data-ar="الموقع">LOCATION</span>
+                    <strong data-en="Gaza, Palestine" data-ar="غزة، فلسطين">Gaza, Palestine</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- EXPERIENCE -->
+
+<section class="experience section" id="role">
+
+    <div class="section-kicker">
+        02 / <span data-en="WHAT I DO" data-ar="ماذا أعمل">WHAT I DO</span>
+    </div>
+
+    <div class="experience-card">
+
+        <div class="experience-number">01</div>
+
+        <div>
+
+            <p class="card-label"
+               data-en="CURRENT ROLE" data-ar="الدور الحالي">
+                CURRENT ROLE
+            </p>
+
+            <h2 data-en="Public Relations<br><span class='gold'>Coordinator</span>"
+                data-ar="منسق<br><span class='gold'>العلاقات العامة</span>">
+                Public Relations
+                <br>
+                <span class="gold">Coordinator</span>
+            </h2>
+
+            <p data-en="Khotwa Youth Center"
+               data-ar="مركز خطوة الشبابي">
+                Khotwa Youth Center
+            </p>
+
+            <p class="role-description"
+               data-en="Contributing to communication, relationship-building, and strengthening connections between the center and its community."
+               data-ar="المساهمة في التواصل وبناء العلاقات وتعزيز الروابط بين المركز والمجتمع.">
+                Contributing to communication,
+                relationship-building, and strengthening connections.
+            </p>
+
+        </div>
+
+        <div class="experience-stamp">
+            KHOTWA
+            <br>
+            <span>YOUTH CENTER</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="contact section" id="contact">
+
+    <div class="section-kicker">
+        03 / <span data-en="LET'S CONNECT" data-ar="لنبقَ على تواصل">LET'S CONNECT</span>
+    </div>
+
+    <div class="contact-inner">
+
+        <h2 data-en="Have a project<br>or an idea? <span class='gold'>Let's talk.</span>"
+            data-ar="لديك مشروع<br>أو فكرة؟ <span class='gold'>يسعدني التواصل.</span>">
+            Have a project
+            <br>
+            or an idea?
+            <span class="gold">Let's talk.</span>
+        </h2>
+
+        <p data-en="Feel free to reach out. I would be glad to connect."
+           data-ar="يسعدني تواصلك، وأرحب دائماً بفرص التعاون والتعارف.">
+            Feel free to reach out.
+            I would be glad to connect.
+        </p>
+
+        <div class="contact-links">
+
+            <a href="https://wa.me/972567984575"
+               target="_blank" rel="noopener">
+
+                <span class="contact-icon">W</span>
+
+                <span>
+                    <small>WHATSAPP</small>
+                    <strong>+972 56 798 4575</strong>
+                </span>
+
+                <b>↗</b>
+
+            </a>
+
+
+            <a href="https://www.instagram.com/asome_2006/"
+               target="_blank" rel="noopener">
+
+                <span class="contact-icon">I</span>
+
+                <span>
+                    <small>INSTAGRAM</small>
+                    <strong>@asome_2006</strong>
+                </span>
+
+                <b>↗</b>
+
+            </a>
+
+
+            <a href="https://www.facebook.com/share/1L87ewmhZb/"
+               target="_blank" rel="noopener">
+
+                <span class="contact-icon">f</span>
+
+                <span>
+                    <small>FACEBOOK</small>
+                    <strong data-en="Visit my profile"
+                            data-ar="زيارة حسابي">
+                        Visit my profile
+                    </strong>
+                </span>
+
+                <b>↗</b>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <a class="brand" href="#home">
+        <span class="brand-mark">A</span>
+        <span>AL-MU'TASIM <span class="gold">HANI AQIL</span></span>
+    </a>
+
+    <span data-en="Personal Portfolio · 2026"
+          data-ar="الموقع الشخصي · 2026">
+        Personal Portfolio · 2026
+    </span>
+
+    <a href="#home" class="back-top"
+       data-en="BACK TO TOP ↑"
+       data-ar="العودة للأعلى ↑">
+        BACK TO TOP ↑
+    </a>
+
+</footer>
+
+
+<!-- LANGUAGE SCRIPT -->
+
+<script>
+
+const langToggle = document.getElementById('langToggle');
+
+let currentLang = 'en';
+
+function setLanguage(lang) {
+
+    currentLang = lang;
+
+    const isArabic = lang === 'ar';
+
+    document.documentElement.lang = lang;
+
+    document.documentElement.dir = isArabic ? 'rtl' : 'ltr';
+
+    document.querySelectorAll('[data-en][data-ar]').forEach(element => {
+
+        element.innerHTML = element.dataset[lang];
+
+    });
+
+    langToggle.textContent = isArabic ? 'English' : 'العربية';
+
+    document.title = isArabic
+        ? 'المعتصم هاني عيقل | الموقع الشخصي'
+        : "Al-Mu'tasim Hani Aqil | Personal Portfolio";
+
+}
+
+langToggle.addEventListener('click', () => {
+
+    setLanguage(currentLang === 'en' ? 'ar' : 'en');
+
+});
+
+</script>
+
+</body>
+</html>
